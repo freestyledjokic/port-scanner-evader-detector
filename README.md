@@ -28,7 +28,3 @@ sudo python3 PSDetect.py
 - Python 3
 - Scapy (for PSDetect.py)
 
-## Author
-
-Andrej Djokic (adjoki01)
-April 2024
